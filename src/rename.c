@@ -5,7 +5,7 @@
 
 */
 
-#include "..include/rename.h"
+#include "../include/rename.h"
 
 void __rename_file(char *__file_name,char *__new_name){
 	move_file(__file_name,__new_name);

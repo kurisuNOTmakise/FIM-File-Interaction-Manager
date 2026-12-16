@@ -8,7 +8,7 @@
 
 
 
-#include "../src/move.h"
+#include "../include/move.h"
 
 #ifndef RENAME_H
 #define RENAME_H
